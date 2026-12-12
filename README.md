@@ -141,4 +141,6 @@ Focus Areas:
   <p><strong>Let's build something amazing together! 🌟</strong></p>
 </div>
 
+## Profile maintenance note
 
+Keep profile highlights focused on work that can be explored in the linked repositories. Review external image and animation URLs periodically, provide useful alternative text for meaningful images, and ensure that the profile remains readable when remote decorative assets fail to load.
